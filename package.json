@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "install-all": "cd server && npm install && cd .. && cd client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
